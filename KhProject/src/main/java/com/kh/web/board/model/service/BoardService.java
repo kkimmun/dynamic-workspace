@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 package com.kh.web.board.model.service;
 
 import java.util.List;
@@ -130,41 +130,3 @@ public class BoardService {
 	
 	
 }
-=======
-package com.kh.web.board.model.service;
-
-import java.util.List;
-
-import org.apache.ibatis.session.SqlSession;
-
-import com.kh.web.board.model.dao.BoardDao;
-import com.kh.web.board.model.dto.BoardDto;
-import com.kh.web.common.Template;
-import com.kh.web.common.model.dto.PageInfo;
-
-public class BoardService {
-
-	private BoardDao bd = new BoardDao();
-	
-	public int selectBoardCount() {
-		
-		SqlSession sqlSession = Template.getSqlSession();
-		
-		int result = bd.selectBoardCount(sqlSession);
-		
-		return result;
-	}
-	
-	public List<BoardDto> selectBoardList(PageInfo pi) {
-		
-		SqlSession sqlSession = Template.getSqlSession();
-		
-		List<BoardDto> boards = bd.selectBoardList(sqlSession, pi);
-		
-		sqlSession.close();
-		
-		return boards;
-	}
-	
-}
->>>>>>> f5b5fdcebf25e31ff5664c1039285780f647854e

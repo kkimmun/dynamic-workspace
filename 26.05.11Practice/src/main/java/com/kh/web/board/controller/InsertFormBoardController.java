@@ -1,4 +1,4 @@
-package com.kh.web.member.controller;
+package com.kh.web.board.controller;
 
 import java.io.IOException;
 import javax.servlet.ServletException;
@@ -7,18 +7,27 @@ import javax.servlet.http.HttpServlet;
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
 
-@WebServlet("/fail.do")
-public class FailForwardController extends HttpServlet {
+/**
+ * Servlet implementation class InsertFormBoardController
+ */
+@WebServlet("/insertform.bo")
+public class InsertFormBoardController extends HttpServlet {
 	private static final long serialVersionUID = 1L;
-    public FailForwardController() {
+       
+    
+    public InsertFormBoardController() {
         super();
+        // TODO Auto-generated constructor stub
     }
 
+	
 	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
-		request.getRequestDispatcher("/WEB-INF/views/common/fail_page.jsp").forward(request, response);
+		request.getRequestDispatcher("/WEB-INF/views/board/insert-form.jsp").forward(request, response);
 	}
 
+	
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		// TODO Auto-generated method stub
 		doGet(request, response);
 	}
 

@@ -49,7 +49,7 @@ public class JoinController extends HttpServlet {
 			response.sendRedirect("/Kh");
 		}else {
 			request.setAttribute("message", "회원가입 실패~~");
-			request.getRequestDispatcher("WEB-INF/veiws/common/fail_page.jsp").forward(request, response);
+			request.getRequestDispatcher("WEB-INF/views/common/fail_page.jsp").forward(request, response);
 			
 		}
 		
