@@ -49,7 +49,7 @@ public class BoardInsertController extends HttpServlet {
 		
 		// 요즘 가장 일반적인 방법은 => 테이블에 컬럼(ROLE)을 하나 만들기 => ADMIN / USER
 		
-		// 1) 요청이 multipart방식으로 잘 왔는가를 확인
+		// 1) 요청이 multipart방식으로 잘 왔는가를 확인g
 		if(ServletFileUpload.isMultipartContent(request)) {
 			
 			// System.out.println("요청이닷~");

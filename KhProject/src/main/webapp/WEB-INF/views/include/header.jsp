@@ -119,7 +119,7 @@
             <a class="nav-link js-scroll-trigger" href="http://localhost:8088/Kh/board.do?page=1">게시판</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="">사진게시판</a>
+            <a class="nav-link js-scroll-trigger" href="http://localhost:8088/Kh/boards.im">사진게시판</a>
           </li>
           
           <c:choose>
@@ -128,7 +128,7 @@
 		          <li class="nav-item">
 		          <a class="nav-link js-scroll-trigger" data-toggle="modal" data-target="#log-in">로그인</a>
 		          </li>
-	a	          <li class="nav-item">
+		          <li class="nav-item">
 		          <a class="nav-link js-scroll-trigger" href="http://localhost:8088/Kh/enroll.do">회원가입</a>
 		          </li>
 	         </c:when>

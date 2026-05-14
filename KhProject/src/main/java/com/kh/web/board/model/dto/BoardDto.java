@@ -12,7 +12,20 @@ public class BoardDto {
 	private int count;
 	private String status;
 	private String userName;
-	
+	private String src;
+	public String getSrc() {
+		return src;
+	}
+
+	public void setSrc(String src) {
+		this.src = src;
+	}
+
+	public BoardDto(String src) {
+		super();
+		this.src = src;
+	}
+
 	public BoardDto() {
 		super();
 	}
@@ -97,8 +110,10 @@ public class BoardDto {
 	public String toString() {
 		return "BoardDto [boardNo=" + boardNo + ", userNo=" + userNo + ", boardTitle=" + boardTitle + ", boardContent="
 				+ boardContent + ", createDate=" + createDate + ", modifyDate=" + modifyDate + ", count=" + count
-				+ ", status=" + status + ", userName=" + userName + "]";
+				+ ", status=" + status + ", userName=" + userName + ", src=" + src + "]";
 	}
+
+	
 	
 	
 	
